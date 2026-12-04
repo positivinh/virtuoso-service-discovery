@@ -13,7 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
-- **Breaking:** Spring Boot 4.1; groupId changed to `io.github.positivinh.virtuoso`.
+- **Breaking:** Spring Boot 4.2 and Spring Cloud 2026.0; groupId changed to `io.github.positivinh.virtuoso`.
 - Reusable CI workflows.
 
 ### Fixed
